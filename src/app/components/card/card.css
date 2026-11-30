@@ -2,16 +2,17 @@
 	position: relative;
 	border: 3px solid #3e4357;
 	border-radius: 10px;
-	width: 350px;
-	height: 500px;
+	width: 100%;
+	max-width: 350px;
+	aspect-ratio: 7 / 10;
 	display: flex;
 	overflow: hidden;
-	margin-top: 10px;
 }
 
 .card__img {
-	min-width: 100%;
-	min-height: 100%;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
 	transition: transform 0.9s ease;
 }
 
