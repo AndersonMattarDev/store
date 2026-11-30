@@ -30,7 +30,7 @@
 								"output": "assets"
 							}
 						],
-						"styles": ["node_modules/bootstrap/dist/css/bootstrap.min.css", "styles.scss"],
+						"styles": ["node_modules/bootstrap/dist/css/bootstrap.min.css", "src/styles.css"],
 						"server": "src/main.server.ts",
 						"outputMode": "server",
 						"security": {
