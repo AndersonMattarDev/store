@@ -7,15 +7,19 @@
 	flex-direction: column;
 
 	width: 100%;
-	min-height: 70px;
+	min-height: 38px;
 	background-color: rgba(0, 0, 0, 0.8);
-	padding: 10px;
+	padding: 4px 10px;
 	color: antiquewhite;
 	font-family: Calibri;
 }
 
 .card-pricing__title {
-	margin-bottom: 3px;
+	margin-bottom: 1px;
+}
+
+.card-pricing__title h3 {
+	font-size: 18px;
 }
 
 .card-pricing__value {

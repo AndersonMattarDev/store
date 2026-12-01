@@ -1,6 +1,6 @@
 .card-label__container {
 	position: absolute;
-	bottom: 90px;
+	bottom: 105px;
 	right: 0;
 }
 
@@ -13,7 +13,7 @@
 	font-size: 12px;
 	font-weight: bold;
 	height: 30px;
-	padding: 0 50px;
+	padding: 30px 16px 16px 16px;
 }
 
 @media (max-width: 480px) {

@@ -8,7 +8,7 @@ import { Component, Input } from '@angular/core';
 })
 export class CardPricing {
 	@Input()
-	gameType: string = 'digital PS4';
+	gameType: string = '';
 	@Input()
-	gamePrice: string = 'R$ 399,90';
+	gamePrice: string = '';
 }
